@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { Analytics } from '@vercel/analytics/next';
 import '../styles/accessibility.css'; // Import accessibility styles
 
 // Enhanced metadata for better SEO
@@ -135,6 +136,9 @@ export default function RootLayout({
         </a>
         
         {children}
+        
+        {/* Vercel Analytics */}
+        <Analytics />
         
         {/* Google AdSense Script */}
         <Script
